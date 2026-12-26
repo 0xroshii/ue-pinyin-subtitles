@@ -10,6 +10,7 @@ from pinyin_text import PinyinConverter, expected_tags, stack, tags, wrap
     ("一场战斗", "yìchǎng zhàndòu"),
     ("不不不", "bù bù bù"),
     ("不得了啊", "bùdéliǎo a"),
+    ("第五百一十七页", "dì wǔbǎi yīshíqī yè"),
     ("看一看", "kànyikàn"),
     ("扫帚", "sàozhou"),
     ("嗯，呣。", "en, m."),

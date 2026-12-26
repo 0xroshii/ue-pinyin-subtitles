@@ -64,7 +64,7 @@ MUST_AFTER = set("我你您他她它咱们还也就又总都可须定许来去�
 DEGREE_AFTER = ("很", "太", "真", "更", "这么", "那么", "像", "不", "多", "好", "挺")
 PERCEIVE = ("听", "看", "找", "办", "做", "想", "见", "拿")
 ORDINAL_BEFORE = set("第十〇零一二三四五六七八九")
-ORDINAL_AFTER = set("〇零二三四五六七八九月号楼")
+ORDINAL_AFTER = set("十〇零二三四五六七八九月号楼")
 YI_SPOKEN = set("同任每某这那下上另再哪")
 
 
