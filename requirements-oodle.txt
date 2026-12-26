@@ -1,0 +1,7 @@
+# Open source decompressor for Oodle data (https://pypi.org/project/pyooz/, GPL-3.0-or-later).
+# Official PyPI wheels, pinned by the SHA-256 that PyPI publishes. pip refuses anything else.
+pyooz==0.0.8 \
+    --hash=sha256:2359d5183388ec89561a3b2358c5533570da352d1e1af4290a932c8d0cf1ec9e \
+    --hash=sha256:193a87c7cd75f75890526503fe67d9160428e47086b42a3aaa092042b71cd406 \
+    --hash=sha256:9c0f22b8bec3277f807215a6256bdc6b77375e4d01067dfb580422c35b1d2d65 \
+    --hash=sha256:7fd7b26bf34a293e2414b6361c16c4dff80c3ba0494fb89e85024c5fd136af61
