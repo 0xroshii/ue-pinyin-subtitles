@@ -3,7 +3,7 @@
 Turns the game's Simplified Chinese subtitles into stacked learning subtitles. It reads your own game
 files and adds a small mod to `Paks/~mods`. No game file is changed.
 
-**Status: not yet tried in either game.** All checks run on the game's files outside the game.
+**Status: not yet tried in either game.** All checks run on the game's files outside the game. `windows.bat` has not been run on a Windows PC.
 
 | Mode | On screen |
 |---|---|
